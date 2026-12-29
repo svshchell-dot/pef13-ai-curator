@@ -1,0 +1,6 @@
+[
+  {"file": "lecture_01_intro.md", "source": "lecture_01_intro.md", "module": "Модуль 1", "topic": "Введение в RAG", "resource_type": "лекция", "level": "любой"},
+  {"file": "lecture_02_embeddings.md", "source": "lecture_02_embeddings.md", "module": "Модуль 2", "topic": "Эмбеддинги и векторный поиск", "resource_type": "лекция", "level": "любой"},
+  {"file": "lecture_03_metrics.md", "source": "lecture_03_metrics.md", "module": "Модуль 3", "topic": "Оценка качества RAG", "resource_type": "лекция", "level": "продвинутый"},
+  {"file": "faq.md", "source": "faq.md", "module": "Общее", "topic": "Организация курса", "resource_type": "FAQ", "level": "любой"}
+]

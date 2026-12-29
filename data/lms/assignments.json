@@ -1,0 +1,5 @@
+[
+  {"id": "a1", "module": "Модуль 1", "title": "Практика 1: базовый RAG", "description": "Собрать пайплайн ingest → retrieve → answer с указанием источника", "deadline": "2026-02-10", "difficulty": "начинающий"},
+  {"id": "a2", "module": "Модуль 2", "title": "Проект: векторный поиск", "description": "Реализовать фильтрацию по метаданным и сравнить top_k=3 и top_k=5", "deadline": "2026-03-15", "difficulty": "продвинутый"},
+  {"id": "a3", "module": "Модуль 3", "title": "Итоговый RAG-проект", "description": "Собрать RAG-ассистента с оценкой качества через RAGAS", "deadline": "2026-04-20", "difficulty": "продвинутый"}
+]

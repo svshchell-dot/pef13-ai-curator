@@ -1,0 +1,4 @@
+id,module,event,deadline,source
+row_1,Модуль 1,Сдать практику 1,2026-02-10,schedule.csv
+row_2,Модуль 2,Сдать проект по эмбеддингам,2026-03-15,schedule.csv
+row_3,Модуль 3,Сдать итоговый RAG-проект,2026-04-20,schedule.csv
